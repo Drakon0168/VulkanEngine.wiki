@@ -1,1 +1,1 @@
-Please view the github pages for documentation under docs/index.html
+Please view the github pages for documentation [here](https://drakon0168.github.io/VulkanEngine/)
